@@ -47,8 +47,8 @@ export default function Home() {
           <a href="/economy" className="hover:text-cyan-400 transition">Economy</a>
           <a href="/population" className="hover:text-cyan-400 transition">Population</a>
           <a href="/technology" className="hover:text-cyan-400 transition">Technology</a>
-          <a href="/" className="hover:text-cyan-400 transition">History</a>
-          <a href="/" className="hover:text-cyan-400 transition">Reference</a>
+          <a href="/history" className="hover:text-cyan-400 transition">History</a>
+          <a href="/reference" className="hover:text-cyan-400 transition">Reference</a>
         </div>
       </aside>
 
